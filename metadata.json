@@ -1,0 +1,6 @@
+{
+  "name": "ShadowRealm Probe",
+  "description": "Diagnostic micro-app testing TC39 ShadowRealm API support and runtime isolation across Bun and the client browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
